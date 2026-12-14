@@ -1,280 +1,77 @@
-# 👋 Hi, I'm Atharv Dugani
+# Hi, I'm Atharv Dugani 👋
 
-> **BCA Graduate | Aspiring Data Professional | Developer | Lifelong Learner**
+### MCA Student | Aspiring Software Developer
 
-Welcome to my personal repository!  
-This repository is a collection of **who I am, what I have learned, what I am building, and where I am heading in my technology career.**
+I'm an MCA student interested in software development, backend engineering, and database management. I enjoy learning new technologies, solving problems, and building practical applications.
 
----
-
-## 🧑‍💻 About Me
-
-I'm a recent **BCA graduate** with an interest in technology, software development, data, and problem-solving.
-
-My journey in technology has been a process of exploring different areas—from programming and web development to databases, data science, and machine learning.
-
-I'm currently focused on strengthening my fundamentals, building practical projects, and figuring out where I can create the most value in the tech industry.
-
-### A few things about me:
-
-- 🎓 BCA Graduate
-- 💻 Interested in Software Development & Data
-- 🐍 Learning and working with Python
-- 📊 Exploring Data Science & Machine Learning
-- 🌐 Interested in Web Development
-- 🗄️ Working with SQL & Databases
-- 🚀 Building projects to learn by doing
-- 📚 Constantly learning new technologies
+- 🎓 MCA Student (2026–2028)
+- 💻 Interested in Backend & Software Development
+- 🌱 Currently working with Python, Django REST Framework, and MySQL
+- 🔍 Exploring Data Science and Machine Learning
+- 🚀 Learning by building real-world projects
 
 ---
 
-## 🛠️ Technologies & Skills
+## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-```text
-C
-Java
-Python
-JavaScript
-PHP
-SQL
-R
-```
+Python · Java · C · JavaScript · PHP · SQL
 
-### Web Development
+**Web Development**
 
-```text
-HTML
-CSS
-JavaScript
-PHP
+HTML · CSS · Django · Django REST Framework · PHP
+
+**Database**
+
 MySQL
-WordPress
-WooCommerce
-Elementor
-```
 
-### Data & Machine Learning
+**Libraries & Tools**
 
-```text
-Python
-NumPy
-Pandas
-Matplotlib
-Seaborn
-Scikit-learn
-Data Cleaning
-Data Wrangling
-Exploratory Data Analysis
-Machine Learning
-```
-
-### Tools
-
-```text
-Git
-GitHub
-VS Code
-XAMPP
-MySQL
-Jupyter Notebook
-```
+NumPy · Pandas · Matplotlib · Git · GitHub · VS Code · Jupyter Notebook
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-I believe the best way to learn technology is to **build things**.
+### [RentIT – Device Rental Platform](https://github.com/AtharvDugani/RentIT)
+A web-based platform designed to allow users to rent, sell, and list electronic devices.
 
-### 🚗 Premium Car Rental System
+**Tech Stack:** Python, Django, Django REST Framework, MySQL
 
-A web-based car rental application where users can create accounts, log in, browse cars, and make bookings.
+### [JARVIS – AI Voice Assistant](https://github.com/AtharvDugani/JARVIS-AI-Voice-Assistant)
+A Python-based AI voice assistant that supports voice interaction, AI conversations, weather updates, and news retrieval.
 
-**Technologies:**
+**Tech Stack:** Python, Google Gemini API, Speech Recognition, Text-to-Speech
 
-- HTML
-- CSS
-- JavaScript
-- PHP
-- MySQL
+### [CPU Scheduling Algorithms](https://github.com/AtharvDugani/CPU_Scheduling_Algorithms)
+A Java-based implementation of CPU scheduling algorithms with scheduling visualization using Gantt charts.
 
-**Key Features:**
+**Tech Stack:** Java
 
-- User registration & login
-- Admin authentication
-- Car management
-- Car booking
-- User booking history
-- Database integration
+### Premium Car Rental System
+A web-based car rental application with user authentication, car management, and booking functionality.
+
+**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL
 
 ---
 
-### 🤖 AI Voice Assistant
+## 📚 Currently Learning
 
-A Python-based voice assistant inspired by the idea of a personal AI assistant.
-
-**Technologies:**
-
-- Python
-- Google Gemini API
-- Speech Recognition
-- Text-to-Speech
-- APIs
-
-**Features explored:**
-
-- Voice interaction
-- AI conversations
-- Weather information
-- News
-- Image/text processing
-- Text-to-speech responses
-Use AI assistant here: https://github.com/AtharvDugani/JARVIS-AI-Voice-Assistant
----
-
-### ⚙️ CPU Scheduling Simulator
-
-A Java-based simulator for understanding CPU scheduling algorithms.
-
-**Algorithms implemented:**
-
-- FCFS
-- SJF
-- Round Robin
-
-The project also explores scheduling visualization using Gantt charts.
-You Can Check out This project on github: https://github.com/AtharvDugani/CPU_Scheduling_Algorithms
+- Backend Development with Django REST Framework
+- Data Structures and Algorithms
+- Python & Data Analysis
+- Database Management
+- Software Development Best Practices
 
 ---
 
-## 📚 What I'm Currently Learning
+## 🔗 Connect With Me
 
-My current focus is on building stronger fundamentals rather than simply collecting technologies.
-
-### Current Learning Areas
-
-- 🐍 Advanced Python
-- 📊 Data Analysis
-- 📈 Statistics
-- 🤖 Machine Learning
-- 🗄️ SQL & Database Management
-- 🧠 Data Structures & Algorithms
-- 🌐 Backend Development
-- 🔧 Git & GitHub
-- 💼 Building real-world projects
+- **LinkedIn:** [Atharv Dugani](https://www.linkedin.com/in/atharv-dugani-6a5274234/)
+- **GitHub:** [AtharvDugani](https://github.com/AtharvDugani)
+- **Email:** duganiatharv@gmail.com
 
 ---
 
-## 🎯 My Career Goal
-
-I don't believe that having a degree automatically defines a career.
-
-A degree can open a door, but **skills, problem-solving ability, projects, communication, and continuous learning determine how far you can go.**
-
-My goal is to develop myself into a technology professional who can:
-
-> **Understand problems → Analyze them → Build solutions → Learn from them → Improve continuously.**
-
-I'm currently exploring different areas of technology to identify the field where my skills and interests align best.
-
----
-
-## 📈 My Learning Philosophy
-
-```text
-Learn
-  ↓
-Build
-  ↓
-Break Things
-  ↓
-Debug
-  ↓
-Understand
-  ↓
-Improve
-  ↓
-Repeat
-```
-
-I prefer **learning by building projects** rather than only completing tutorials.
-
----
-
-## 🗺️ My Roadmap
-
-### Foundation
-
-- [x] Learn programming fundamentals
-- [x] Complete BCA
-- [x] Learn SQL
-- [x] Learn web development fundamentals
-- [x] Build academic projects
-
-### Development
-
-- [ ] Strengthen Java & Python
-- [ ] Improve DSA
-- [ ] Build production-quality projects
-- [ ] Learn backend development deeply
-- [ ] Improve Git & GitHub workflow
-
-### Data
-
-- [ ] Strengthen statistics
-- [ ] Master Pandas & NumPy
-- [ ] Improve EDA skills
-- [ ] Learn Machine Learning deeply
-- [ ] Build end-to-end data projects
-
-### Professional Growth
-
-- [ ] Contribute to open source
-- [ ] Build a strong GitHub portfolio
-- [ ] Collaborate on real-world projects
-- [ ] Gain industry experience
-- [ ] Keep learning continuously
-
----
-
-## 🌱 Beyond Code
-
-Technology isn't only about writing code.
-
-I'm also interested in:
-
-- ✍️ Technical & content writing
-- 🧠 Learning new concepts
-- 📚 Reading and research
-- 🤝 Community activities
-- 🎤 Improving communication
-- 📢 Sharing knowledge
-
----
-
-## 📫 Connect With Me
-
-**GitHub:** https://github.com/AtharvDugani
-
-**LinkedIn:** https://www.linkedin.com/in/atharv-dugani-6a5274234/
-
-**Email:** duganiatharv@gmail.com
-
----
-
-## ⭐ Final Note
-
-This repository isn't meant to be a perfect representation of me.
-
-It is meant to be a **record of my progress**.
-
-Every project, mistake, experiment, and contribution represents one step forward.
-
-> **Still learning. Still building. Still figuring things out.**
-
----
-
-### 🚀 Thanks for visiting!
-
-If you find something interesting here, feel free to explore the repositories.
+*Always learning, building, and improving.* 🚀
