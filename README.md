@@ -12,23 +12,24 @@ I'm an MCA student interested in software development, backend engineering, and 
 
 ---
 
-## 🛠️ Technical Skills
+🛠️ Technical Skills
 
-💻 Programming Languages
+Programming Languages
 
-![Python](https://shields.io) · ![Java](https://shields.io) · ![JavaScript](https://shields.io) · ![SQL](https://shields.io)
+Python · Java · C · JavaScript · PHP · SQL
 
-🌐 Frontend Development
+Web Development
 
-![HTML5](https://shields.io) · ![CSS3](https://shields.io)  
+HTML · CSS · Django · Django REST Framework · PHP
 
-⚙️ Backend & Databases
+Database
 
-![MySQL](https://shields.io) · ![Django](https://shields.io) · ![DjangoREST](https://shields.io) 
+MySQL
 
-🔧 Tools & Platforms
+Libraries & Tools
 
-![NumPy](https://shields.io) · ![Pandas](https://shields.io) · ![Matplotlib](https://shields.io) · ![Git](https://shields.io) · ![GitHub](https://shields.io) · ![VS Code](https://shields.io) · ![Jupyter](https://shields.io)
+NumPy · Pandas · Matplotlib · Git · GitHub · VS Code · Jupyter Notebook
+
 
 ---
 
